@@ -21,3 +21,12 @@ use #dbname#
 db.#collections_name#.find({x:1})
 db.#collections_name#.update({x:1},{$set:{z:99}})
 ```
+
+备份
+```shell
+mongodump -h localhost:27017 -d leanote  -o  d:\data_backup\leanote_20150327
+```
+恢复
+```shell
+mongorestore -h localhost:27017  -d leanote  D:\data_backup\leanote_20150327\leanote  --drop
+```
